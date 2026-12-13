@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: supplyflow
+  datasource:
+    url: jdbc:postgresql://localhost:5432/supplyflow
+    username: supplyflow
+    password: supplyflow
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true

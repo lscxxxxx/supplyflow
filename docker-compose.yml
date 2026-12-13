@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: supplyflow-postgres
+    environment:
+      POSTGRES_DB: supplyflow
+      POSTGRES_USER: supplyflow
+      POSTGRES_PASSWORD: supplyflow
+    ports:
+      - "5432:5432"
+    volumes:
+      - supplyflow_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supplyflow -d supplyflow"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  supplyflow_pgdata:
