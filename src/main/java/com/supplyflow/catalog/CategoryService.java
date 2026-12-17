@@ -17,9 +17,9 @@ public class CategoryService {
     @Transactional
     public Category create(String name) {
         String cleanName = name.trim();
-        if (repository.existsByNameIgnoreCase(cleanName)) {
-            throw new DuplicateCategoryException(cleanName);
-        }
+        // if (repository.existsByNameIgnoreCase(cleanName)) {
+        //     throw new DuplicateCategoryException(cleanName);
+        // }
         return repository.save(new Category(cleanName));
     }
 
