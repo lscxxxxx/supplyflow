@@ -2,10 +2,12 @@ package com.supplyflow.catalog;
 
 import java.time.LocalDateTime;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
 public record CategoryResponse(
-        Long id,
-        String name,
-        LocalDateTime createdAt) {
+        @Schema(description = "Identificador da categoria", example = "1") Long id,
+        @Schema(description = "Nome da categoria", example = "Papelaria") String name,
+        @Schema(description = "Data e hora de criação") LocalDateTime createdAt) {
 
     public static CategoryResponse from(Category category) {
         return new CategoryResponse(
