@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

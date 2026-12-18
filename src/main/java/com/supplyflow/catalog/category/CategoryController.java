@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;

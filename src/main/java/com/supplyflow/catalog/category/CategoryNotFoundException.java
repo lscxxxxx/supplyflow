@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 public class CategoryNotFoundException extends RuntimeException {
 

@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

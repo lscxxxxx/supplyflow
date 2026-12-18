@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

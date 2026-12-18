@@ -1,4 +1,4 @@
-package com.supplyflow.catalog;
+package com.supplyflow.catalog.category;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

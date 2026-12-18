@@ -1,7 +1,7 @@
-package com.supplyflow.shared;
+package com.supplyflow.shared.error;
 
-import com.supplyflow.catalog.CategoryNotFoundException;
-import com.supplyflow.catalog.DuplicateCategoryException;
+import com.supplyflow.catalog.category.CategoryNotFoundException;
+import com.supplyflow.catalog.category.DuplicateCategoryException;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
