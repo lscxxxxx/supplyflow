@@ -1,6 +1,8 @@
 package com.supplyflow.catalog.category;
 
-public class DuplicateCategoryException extends RuntimeException {
+import com.supplyflow.shared.error.ConflictException;
+
+public class DuplicateCategoryException extends ConflictException {
 
     public DuplicateCategoryException(String name) {
         super("Já existe uma categoria com o nome: " + name);

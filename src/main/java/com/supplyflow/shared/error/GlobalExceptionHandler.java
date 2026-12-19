@@ -1,7 +1,5 @@
 package com.supplyflow.shared.error;
 
-import com.supplyflow.catalog.category.CategoryNotFoundException;
-import com.supplyflow.catalog.category.DuplicateCategoryException;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
@@ -16,15 +14,15 @@ import java.util.Map;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
-    @ExceptionHandler(CategoryNotFoundException.class)
-    public ProblemDetail handleNotFound(CategoryNotFoundException ex) {
+    @ExceptionHandler(NotFoundException.class)
+    public ProblemDetail handleNotFound(NotFoundException ex) {
         ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, ex.getMessage());
         problem.setTitle("Recurso não encontrado");
         return problem;
     }
 
-    @ExceptionHandler(DuplicateCategoryException.class)
-    public ProblemDetail handleDuplicate(DuplicateCategoryException ex) {
+    @ExceptionHandler(ConflictException.class)
+    public ProblemDetail handleConflict(ConflictException ex) {
         ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.CONFLICT, ex.getMessage());
         problem.setTitle("Conflito de dados");
         return problem;
